@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maximum Using Java script</title>
+</head>
+<body>
+    <h2 style="color: deepmarron;font-size: 40px;font-weight: bolder;font-family: fantasy;">Let's find the maximum value!</h2>
+    <p style="color: deepgreen;font-size: 40px;font-weight: bolder;font-family: fantasy;">Maximum value in Java script can be found by using the Math.max() method.</p>
+    <p style="color: deepskyblue;font-size: 40px;font-weight: bolder;font-family: fantasy;">The maximum value is: </p>
+    <p id="result" style="color: deepskyblue;font-size: 40px;font-weight: bolder;font-family: fantasy;"></p>
+    <script>
+        function findMax() {
+           var i ;
+              var max = -3; 
+              for (i = 0; i < arguments.length; i++) {
+                ;
+                if (arguments[i] > max) {
+                    max = arguments[i];
+                }
+            }
+        return max;
+        }
+        var result = findMax(3, 5, 7, 2, 8);
+        document.getElementById("result").innerHTML = "The maximum value is: " + result;
+
+    </script>
+</body>
+</html>
